@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>BoldFrame AI Studio</title><link>https://hooda1.github.io/aura-quant-engine/</link><description>AI Inventions, Zero-Knowledge Security & Quant Systems</description>
+  <item><title>Why 80% Win-Rate XAUUSD &amp; BTCUSD Backtests Fail Live: Commission Drag Math</title><link>https://hooda1.github.io/aura-quant-engine/guides/xauusd-btcusd-commission-drag-closed-candle-audit-2026-12-03.html</link><description>A 1-minute Gold scalping strategy that shows an 80% win rate in backtesting can still blow up a live account in two weeks.
+
+Two silent killers rarely show up in default chart previews:
+
+1. Intra-Bar Repainting: Arrows that flash mid-candle and disappear before the close make hist</description></item>
   <item><title>Why Direct API Cloud Pipelines Beat Headless Browser Automation for Multi-Platform Publishing</title><link>https://hooda1.github.io/aura-quant-engine/guides/direct-api-github-actions-vs-headless-browser-bots-2026-12-02.html</link><description>If your automation pipeline relies on clicking buttons inside a headless browser, you don't have an automation—you have a full-time babysitting job.
 
 Every time a platform updates a CSS class, triggers a 'Verify it's you' prompt, or locks a Chromium profile, the whole stack goes </description></item>
@@ -56,7 +61,4 @@ Every time a platform updates a CSS class, triggers a 'Verify it's you' prompt, 
 Why? Because a standard password box confirms the vault exists—and most apps sync encrypted blobs to a cloud database you don't control.
 
 At BoldFrame AI Studio, we engineered the AURA Zero-K</description></item>
-  <item><title>Why Direct API Cloud Pipelines Beat Headless Browser Automation for Multi-Platform Publishing</title><link>https://hooda1.github.io/aura-quant-engine/guides/direct-api-github-actions-vs-headless-browser-bots-2026-11-25.html</link><description>If your automation pipeline relies on clicking buttons inside a headless browser, you don't have an automation—you have a full-time babysitting job.
-
-Every time a platform updates a CSS class, triggers a 'Verify it's you' prompt, or locks a Chromium profile, the whole stack goes </description></item>
 </channel></rss>

@@ -1,7 +1,7 @@
 {
-  "last_idx": 0,
+  "last_idx": 1,
   "reddit_last_date": "",
-  "seo_last_date": "2026-12-02",
+  "seo_last_date": "2026-12-03",
   "published_guides": [
     {
       "slug": "offline-seed-phrase-plausible-deniability-vault-2026-11-21",
@@ -134,6 +134,12 @@
       "title": "Why Direct API Cloud Pipelines Beat Headless Browser Automation for Multi-Platform Publishing",
       "date": "2026-12-02",
       "desc": "If your automation pipeline relies on clicking buttons inside a headless browser, you don't have an automation\u2014you have a full-time babysitting job.\n\nEvery time a platform updates a CSS class, triggers a 'Verify it's you' prompt, or locks a Chromium profile, the whole stack goes "
+    },
+    {
+      "slug": "xauusd-btcusd-commission-drag-closed-candle-audit-2026-12-03",
+      "title": "Why 80% Win-Rate XAUUSD & BTCUSD Backtests Fail Live: Commission Drag Math",
+      "date": "2026-12-03",
+      "desc": "A 1-minute Gold scalping strategy that shows an 80% win rate in backtesting can still blow up a live account in two weeks.\n\nTwo silent killers rarely show up in default chart previews:\n\n1. Intra-Bar Repainting: Arrows that flash mid-candle and disappear before the close make hist"
     }
   ]
 }
