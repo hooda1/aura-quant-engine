@@ -1,7 +1,7 @@
 {
-  "last_idx": 0,
+  "last_idx": 1,
   "reddit_last_date": "",
-  "seo_last_date": "2026-12-03",
+  "seo_last_date": "2026-12-04",
   "published_guides": [
     {
       "slug": "offline-seed-phrase-plausible-deniability-vault-2026-11-21",
@@ -139,6 +139,12 @@
       "slug": "xauusd-btcusd-commission-drag-closed-candle-audit-2026-12-03",
       "title": "Why 80% Win-Rate XAUUSD & BTCUSD Backtests Fail Live: Commission Drag Math",
       "date": "2026-12-03",
+      "desc": "A 1-minute Gold scalping strategy that shows an 80% win rate in backtesting can still blow up a live account in two weeks.\n\nTwo silent killers rarely show up in default chart previews:\n\n1. Intra-Bar Repainting: Arrows that flash mid-candle and disappear before the close make hist"
+    },
+    {
+      "slug": "xauusd-btcusd-commission-drag-closed-candle-audit-2026-12-04",
+      "title": "Why 80% Win-Rate XAUUSD & BTCUSD Backtests Fail Live: Commission Drag Math",
+      "date": "2026-12-04",
       "desc": "A 1-minute Gold scalping strategy that shows an 80% win rate in backtesting can still blow up a live account in two weeks.\n\nTwo silent killers rarely show up in default chart previews:\n\n1. Intra-Bar Repainting: Arrows that flash mid-candle and disappear before the close make hist"
     }
   ]
