@@ -1,7 +1,7 @@
 {
-  "last_idx": 1,
+  "last_idx": 2,
   "reddit_last_date": "",
-  "seo_last_date": "2026-12-11",
+  "seo_last_date": "2026-12-12",
   "published_guides": [
     {
       "slug": "offline-seed-phrase-plausible-deniability-vault-2026-11-21",
@@ -223,6 +223,12 @@
       "slug": "direct-api-github-actions-vs-headless-browser-bots-2026-12-11",
       "title": "Why Direct API Cloud Pipelines Beat Headless Browser Automation for Multi-Platform Publishing",
       "date": "2026-12-11",
+      "desc": "If your automation pipeline relies on clicking buttons inside a headless browser, you don't have an automation\u2014you have a full-time babysitting job.\n\nEvery time a platform updates a CSS class, triggers a 'Verify it's you' prompt, or locks a Chromium profile, the whole stack goes "
+    },
+    {
+      "slug": "direct-api-github-actions-vs-headless-browser-bots-2026-12-12",
+      "title": "Why Direct API Cloud Pipelines Beat Headless Browser Automation for Multi-Platform Publishing",
+      "date": "2026-12-12",
       "desc": "If your automation pipeline relies on clicking buttons inside a headless browser, you don't have an automation\u2014you have a full-time babysitting job.\n\nEvery time a platform updates a CSS class, triggers a 'Verify it's you' prompt, or locks a Chromium profile, the whole stack goes "
     }
   ]
